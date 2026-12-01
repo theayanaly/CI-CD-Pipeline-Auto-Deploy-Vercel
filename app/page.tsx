@@ -13,7 +13,7 @@ export default function Home() {
             AA
           </div>
           <span className="font-semibold tracking-tight text-slate-200">
-            Ayan Ali
+            Ayan Ali here
           </span>
         </div>
 

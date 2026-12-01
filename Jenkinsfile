@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        VERCEL_TOKEN = credentials('vercel-token')
+        VERCEL_TOKEN = credentials('vercel_token')
     }
 
     stages {
@@ -23,10 +23,7 @@ pipeline {
         }
         stage('Deploy') {
             steps {
-                bat '''
-                   npx vercel link --project nextjs-pipeline --yes --token=%VERCEL_TOKEN%'
-                   npx vercel --prod --yes --token=%VERCEL_TOKEN%'
-                    '''
+                bat 'npx vercel --prod --yes --token=%VERCEL_TOKEN%'
             }
         }
     }

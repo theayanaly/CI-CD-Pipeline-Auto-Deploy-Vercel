@@ -114,4 +114,39 @@ export default function Home() {
             Learn
           </a>
           <a
-            className="flex items-center gap-1.5 hover:text-
+            className="flex items-center gap-1.5 hover:text-slate-300 transition-colors"
+            href="https://vercel.com/templates?framework=next.js"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Image
+              aria-hidden
+              className="invert opacity-60"
+              src="/window.svg"
+              alt="Window icon"
+              width={14}
+              height={14}
+            />
+            Examples
+          </a>
+          <a
+            className="flex items-center gap-1.5 hover:text-slate-300 transition-colors"
+            href="https://nextjs.org"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Image
+              aria-hidden
+              className="invert opacity-60"
+              src="/globe.svg"
+              alt="Globe icon"
+              width={14}
+              height={14}
+            />
+            Next.js.org
+          </a>
+        </div>
+      </footer>
+    </div>
+  );
+}

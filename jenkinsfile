@@ -1,0 +1,39 @@
+pipeline {
+    agent any
+
+    environment {
+        VERCEL_TOKEN = credentials('vercel-token')
+    }
+
+    stages {
+        stage('Install') {
+            steps {
+                bat 'npm install'
+            }
+        }
+        stage('Test') {
+            steps {
+                bat 'npm run test --if-present'
+            }
+        }
+        stage('Build') {
+            steps {
+                bat 'npm run build'
+            }
+        }
+        stage('Deploy') {
+            steps {
+                bat 'npx vercel --prod --yes --token=%VERCEL_TOKEN%'
+            }
+        }
+    }
+
+    post {
+        success {
+            echo 'Deployment to Vercel succeeded!'
+        }
+        failure {
+            echo 'Pipeline failed! Check console logs.'
+        }
+    }
+}

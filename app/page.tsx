@@ -153,4 +153,18 @@ export default function HomePage() {
           }
         }
         .animate-float {
-          animation: float 3.6s
+          animation: float 3.6s ease-in-out infinite;
+        }
+        .animate-spin-slow {
+          animation: spinSlow 9s linear infinite;
+        }
+        .animate-blob {
+          animation: blobMove 7s ease-in-out infinite;
+        }
+        .animate-blob-slow {
+          animation: blobMove 10s ease-in-out infinite reverse;
+        }
+      `}</style>
+    </main>
+  );
+}

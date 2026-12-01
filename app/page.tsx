@@ -13,7 +13,7 @@ export default function Home() {
             AA
           </div>
           <span className="font-semibold tracking-tight text-slate-200">
-            THIS IS AYAN ALI having fun with Next.js 13 App Router + Tailwind CSS + Vercel CI/CD
+            THIS this is ayana aly having fun with Next.js 13 App Router + Tailwind CSS + Vercel CI/CD
           </span>
         </div>
 

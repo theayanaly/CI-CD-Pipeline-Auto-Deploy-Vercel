@@ -23,8 +23,10 @@ pipeline {
         }
         stage('Deploy') {
             steps {
-                npx vercel link --project next-js-pipeline --yes --token=%VERCEL_TOKEN%
-                bat 'npx vercel --prod --yes --token=%VERCEL_TOKEN%'
+                bat '''
+                    npx vercel link --project next-js-pipeline --yes --token=%VERCEL_TOKEN%
+                    npx vercel --prod --yes --token=%VERCEL_TOKEN%
+                '''
             }
         }
     }

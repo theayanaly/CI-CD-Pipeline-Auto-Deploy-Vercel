@@ -58,7 +58,7 @@ export default function HomePage() {
               className={`relative h-36 w-36 sm:h-40 sm:w-40 overflow-hidden rounded-full border-4 bg-white transition-all duration-500 ${modeConfig.ring}`}
             >
               <img
-                src="/gojo.jpg"
+                src="/gojo.png"
                 alt="Satoru Gojo anime character"
                 className="h-full w-full object-cover object-top transition-transform duration-500 hover:scale-105"
               />

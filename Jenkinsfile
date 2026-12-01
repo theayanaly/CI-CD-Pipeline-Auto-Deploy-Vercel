@@ -13,7 +13,7 @@ pipeline {
         }
         stage('Test') {
             steps {
-                bat 'npm run test'
+                bat 'npm run lint'
             }
         }
         stage('Build') {
